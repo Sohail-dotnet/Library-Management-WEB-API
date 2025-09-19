@@ -1,0 +1,142 @@
+[
+  {
+    "Id": 1,
+    "Title": "To Kill a Mockingbird",
+    "Author": "Harper Lee",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 2,
+    "Title": "1984",
+    "Author": "George Orwell",
+    "IsIssued": true,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 3,
+    "Title": "The Great Gatsby",
+    "Author": "F. Scott Fitzgerald",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 4,
+    "Title": "Pride and Prejudice",
+    "Author": "Jane Austen",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 5,
+    "Title": "The Catcher in the Rye",
+    "Author": "J.D. Salinger",
+    "IsIssued": true,
+    "IssuedToMemberId": 105
+  },
+  {
+    "Id": 6,
+    "Title": "The Hobbit",
+    "Author": "J.R.R. Tolkien",
+    "IsIssued": true,
+    "IssuedToMemberId": 106
+  },
+  {
+    "Id": 7,
+    "Title": "Fahrenheit 451",
+    "Author": "Ray Bradbury",
+    "IsIssued": true,
+    "IssuedToMemberId": 107
+  },
+  {
+    "Id": 8,
+    "Title": "Atomic Habits",
+    "Author": "James Clear",
+    "IsIssued": true,
+    "IssuedToMemberId": 107
+  },
+  {
+    "Id": 9,
+    "Title": "To Kill a Mockingbird",
+    "Author": "Harper Lee",
+    "IsIssued": true,
+    "IssuedToMemberId": 109
+  },
+  {
+    "Id": 10,
+    "Title": "1984 II",
+    "Author": "George Orwell",
+    "IsIssued": true,
+    "IssuedToMemberId": 115
+  },
+  {
+    "Id": 11,
+    "Title": "The Great Gatsby",
+    "Author": "F. Scott Fitzgerald",
+    "IsIssued": true,
+    "IssuedToMemberId": 106
+  },
+  {
+    "Id": 12,
+    "Title": "The Catcher in the Rye",
+    "Author": "J.D. Salinger",
+    "IsIssued": true,
+    "IssuedToMemberId": 102
+  },
+  {
+    "Id": 13,
+    "Title": "Pride and Prejudice",
+    "Author": "Jane Austen",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 14,
+    "Title": "Brave New World",
+    "Author": "Aldous Huxley",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 15,
+    "Title": "Moby-Dick",
+    "Author": "Herman Melville",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 16,
+    "Title": "Fahrenheit 451",
+    "Author": "Ray Bradbury",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 17,
+    "Title": "The Hobbit 2",
+    "Author": "J.R.R. Tolkien",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  },
+  {
+    "Id": 18,
+    "Title": "Crime and Punishment",
+    "Author": "Fyodor Dostoevsky",
+    "IsIssued": true,
+    "IssuedToMemberId": 121
+  },
+  {
+    "Id": 19,
+    "Title": "The Odyssey",
+    "Author": "Homer",
+    "IsIssued": true,
+    "IssuedToMemberId": 101
+  },
+  {
+    "Id": 20,
+    "Title": "The Book Thief",
+    "Author": "Markus Zusak",
+    "IsIssued": false,
+    "IssuedToMemberId": null
+  }
+]
